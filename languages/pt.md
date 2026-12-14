@@ -1,54 +1,200 @@
 <div align="center">
-<h1>Raphaela Monteiro</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Sans+Mono&weight=600&size=24&duration=4970&pause=990&color=B2A5FF&center=true&width=800&height=80&lines=Curiosa+sobre+sistemas+complexos.+Movida+a+construí-los.;Construo+coisas+que+quero+entender.)](https://git.io/typing-svg)
+# Raphaela Monteiro
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Sans+Mono&weight=600&size=22&duration=4500&pause=1000&color=B2A5FF&center=true&vCenter=true&width=850&height=70&lines=Construo+coisas+que+quero+entender.;Curiosa+por+sistemas+complexos.+Movida+a+projet%C3%A1-los.;De+software+a+sistemas%2C+e+al%C3%A9m.)](https://git.io/typing-svg)
+
+**Desenvolvedora de Software · Engenharia de Software · IA · Sistemas**
+
+[Portfólio](https://raphaelamonteiro.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/raphaelamonteiro/) · [E-mail](mailto:raphaelabm.dev@gmail.com)
+
 </div>
-
-## $ whoami
-
-<img align="right" width="150" src="../assets/rocket.gif"/>
-
-Sou desenvolvedora de software e estudante de Análise e Desenvolvimento de Sistemas na FATEC Prof. Jessen Vidal.
-
-**Gosto de entender o que acontece por baixo da abstração.**
-
-Construo software em toda a stack — de APIs e sistemas distribuídos a aplicações de IA e infraestrutura — enquanto me aproximo gradualmente de programação de sistemas, computação embarcada e software de voo.
-
-Hoje em dia você provavelmente me encontra entre um terminal Linux, uma base de código e algo relacionado a espaço.
-
-Me interesso por problemas de engenharia onde software encontra restrições: performance, confiabilidade, timing, hardware e autonomia.
-
-**Atualmente:** escrevendo meu TCC sobre uma arquitetura de referência para sistemas regionais de PNT (Posicionamento, Navegação e Tempo).
 
 ---
 
-## 🎯 Interesses de Pesquisa
+## `$ whoami`
 
-Arquitetura de Computadores • Sistemas Autônomos • Sistemas de Tempo Real • Computação Aeroespacial • Software de Voo • Sistemas Embarcados • Inteligência Artificial
+<img align="right" width="145" src="assets/rocket.gif" alt="Animação de foguete"/>
 
-## 🌟 Projetos Selecionados
+Sou Desenvolvedora de Software. Concluí recentemente meus estudos em Análise e Desenvolvimento de Sistemas na **FATEC Prof. Jessen Vidal**, no Brasil, e atualmente aguardo a formatura.
 
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| [**SPRB-BD**](https://raphaelamonteiro.vercel.app/projects/sprb-bd) | Protótipo de sistema regional brasileiro de PNT — arquitetura de referência em 4 camadas para infraestrutura soberana de navegação, validada por 137 testes de integração. TG desenvolvido em time de pesquisa no ITA. | `Python`, `FastAPI`, `Apache Spark`, `PostgreSQL`, `React` |
-| [**Camplana**](https://raphaelamonteiro.vercel.app/projects/camplana) | Plataforma de IA explicável para planejamento de campanhas de comissão. LLMs geram código Python que roda isolado sobre dados reais — nunca números diretamente — com integração gRPC entre backends Java e Python. | `Java`, `Spring`, `Python`, `gRPC`, `Vue`, `LangGraph`, `Docker` |
-| [**Kitsune Infrastructure**](https://github.com/raphaelamonteiro/kitsune-infrastructure) | Laboratório de infraestrutura AWS replicando ambiente de produção seguro e escalável com HAProxy, proxy reverso Nginx, containers Docker e acesso restrito via VPN/SSH. | `AWS`, `Nginx`, `Docker`, `WireGuard`, `HAProxy`, `Linux` |
-| [**Orbita**](https://github.com/raphaelamonteiro/orbita) | Plataforma de atendimento com chat estruturado, triagem com IA e painel administrativo para gestão de filas e métricas de performance. | `React Native`, `NestJS`, `Next.js`, `MongoDB`, `WebSockets` |
-| [**Adatech**](https://github.com/raphaelamonteiro/adatech) | Agente de IA que automatiza registro aduaneiro gerando descrições de produto em conformidade com padrões da Receita Federal (RFB), reduzindo entrada manual e melhorando consistência. | `Python`, `PostgreSQL`, `React`, `TypeScript`, `Ollama` |
+Minha jornada na tecnologia começou com design e evoluiu para engenharia de software. Desde então, explorei diferentes camadas da computação — de aplicações full-stack e APIs a sistemas de IA, engenharia de dados e infraestrutura em nuvem.
 
-Leia os estudos de caso completos no meu **[portfólio](https://raphaelamonteiro.vercel.app/projects)**.
+**Gosto de entender o que acontece por baixo da abstração.**
 
-> 🚧 Mais projetos estão em desenvolvimento.
+Tenho interesse especial em problemas complexos de engenharia envolvendo arquitetura de software, desempenho, confiabilidade, sistemas distribuídos e a interação entre software e hardware.
+
+Atualmente exploro programação de sistemas, computação embarcada e software aeroespacial.
+
+Em algum lugar entre um terminal Linux, um diagrama de arquitetura e a órbita de um satélite.
+
+---
+
+## 🛰️ Áreas de Interesse
+
+- Engenharia de Software e Arquitetura de Sistemas
+- Sistemas Distribuídos e Autônomos
+- Inteligência Artificial e Aprendizado de Máquina Aplicado
+- Computação Aeroespacial e Sistemas de Satélites
+- Sistemas Embarcados e de Tempo Real
+- Arquitetura de Computadores e Programação de Sistemas
+- Computação de Alto Desempenho e Confiável
+
+---
+
+## 🚀 Projetos em Destaque
+
+Projetos nos quais contribuí, construí ou explorei em engenharia de software, pesquisa, IA e infraestrutura.
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [**SPRB-BD**](https://raphaelamonteiro.vercel.app/projects/sprb-bd) | Arquitetura de referência para um sistema brasileiro regional de Posicionamento, Navegação e Temporização (PNT). Projeto de pesquisa desenvolvido com equipe acadêmica, com contribuições no desenvolvimento backend, gerenciamento de satélites, persistência em PostgreSQL e visualização de constelação. Validado por 137 testes de integração. | `Python` `FastAPI` `PostgreSQL` `Apache Spark` `React` |
+| [**Mission Critical Engine**](https://github.com/raphaelamonteiro/mission-critical-engine) | Simulador de processamento de telemetria espacial em C11 desenvolvido como demonstração para uma palestra no DevFest. Explora conceitos de tratamento de falhas inspirados em FDIR, integridade de dados, filas de capacidade limitada, detecção de duplicatas e tratamento determinístico de falhas. | `C11` `GCC` `Make` `Windows` |
+| [**Camplana**](https://github.com/raphaelamonteiro/camplana) | Plataforma de IA explicável para planejamento de campanhas de comissão. Utiliza LLMs para gerar código Python executado em ambiente isolado sobre dados reais, com integração gRPC entre serviços Java e Python. | `Java` `Spring` `Python` `gRPC` `Vue` `LangGraph` `Docker` |
+| [**Kitsune Infrastructure**](https://github.com/raphaelamonteiro/kitsune-infrastructure) | Laboratório de infraestrutura explorando padrões seguros e escaláveis de deploy na AWS, incluindo balanceamento de carga, proxy reverso, conteinerização e acesso remoto restrito. | `AWS` `Linux` `Docker` `WireGuard` `HAProxy` `Nginx` |
+| [**AdaTrade**](https://github.com/raphaelamonteiro/adatrade) | Projeto de dados aplicados explorando dados do comércio exterior brasileiro, previsão de séries temporais e visualização para extrair insights de conjuntos de dados públicos. | `Python` `Prophet` `Power BI` `PostgreSQL` `React` `Node.js` |
+| [**Orbita**](https://github.com/raphaelamonteiro/orbita) | Plataforma de suporte com conversas estruturadas, triagem assistida por IA e painel administrativo para gerenciamento de filas e métricas de desempenho. | `React Native` `NestJS` `Next.js` `MongoDB` `WebSockets` |
+
+**Mais estudos de caso técnicos:** [raphaelamonteiro.vercel.app/projects](https://raphaelamonteiro.vercel.app/projects)
+
+---
+
+## 🔬 Pesquisa e Publicações
+
+### SPRB-BD — Sistemas Regionais de Posicionamento, Navegação e Temporização
+
+Projeto de pesquisa focado em uma arquitetura de referência para um sistema regional brasileiro de PNT.
+
+Minhas contribuições incluíram desenvolvimento backend, cadastro e gerenciamento de satélites, persistência em PostgreSQL e visualização de constelação.
+
+**Publicação:** [SPRB-BD: Uma Arquitetura de Referência para Sistemas de Posicionamento Regional](https://revistatopicos.com.br/artigos/sprb-bd-uma-arquitetura-de-referencia-para-sistemas-de-posicionamento-regional)
+
+Publicado na *Revista Tópicos*.
+
+---
+
+## 🌍 Comunidade e Engajamento Técnico
+
+- **DevFest São José dos Campos 2026** — Palestrante. <br>
+  Palestra: *Beyond Try/Catch: Designing Resilient Software for the Real World.*
+
+- **WorCAP 2026 — INPE** — Participante. <br>
+  Desenvolvi uma abordagem de aprendizado de máquina para precipitação mensal utilizando dados de reanálise climática.
+
+- **ICPC South America Brazil First Phase 2026** — Staff do evento.
+
+- **PyDay São José dos Campos Outubro de 2025** — Palestrante. <br>
+  Palestra: *AdaTrade – Market Intelligence for Borderless Trade.*
+
+---
 
 ## ☕ Experiência Profissional
 
-### Estagiária de Desenvolvimento de Software — Wave Concept Software
-Trabalhando em aplicações enterprise em toda a stack, principalmente com C#, .NET, Angular, TypeScript e PostgreSQL.
+### Estagiária de Desenvolvimento de Software — WaveConcept Software
+*Fevereiro de 2025 – Presente*
+<br>
+Atuando em desenvolvimento full-stack, regras de negócio, design de APIs, persistência de dados e integrações de sistemas em software corporativo.
 
-**Destaques**
-- Projetei um agente de IA conversacional usando .NET, Ollama e Semantic Kernel para automatizar o atendimento ao cliente em delivery.
-- Integrei a solução de IA com APIs de pedidos e clientes, melhorando a eficiência operacional.
-- Contribuí para boas práticas de engenharia de software em múltiplos projetos.
+**Contribuições Selecionadas**
+- **Modelagem de Domínio Financeiro:** Contribuí para a evolução de um módulo legado de gestão financeira, reestruturando entidades de conta, transações financeiras e histórico de saldos enquanto tratava migração de dados, integridade referencial e preservação de dados históricos.
+
+- **Regras de Negócio e Fluxos Financeiros:** Trabalhei em fluxos de checkout e crédito de clientes, abordando elegibilidade e aplicação automática de cupons, pagamentos parciais, saldos em aberto e validações de fechamento de caixa.
+
+- **Fluxos de Entrega Agendada:** Implementei regras de negócio para pedidos agendados, incluindo validação de disponibilidade, restrições de data e horário, restrições de expedição e aplicação consistente nas interfaces de API e administrativa.
+
+- **Exportação de Dados e Ferramentas Administrativas:** Trabalhei na funcionalidade reutilizável de exportação de tabelas de dados, suportando fluxos em CSV e XLSX, filtragem, ordenação e limites de registros.
+
+- **Experiência de Suporte Assistida por IA:** Contribuí para a integração e organização de um assistente de IA na plataforma administrativa, preservando o comportamento existente de chat, onboarding, feedback e tratamento de erros.
+
+- **Engenharia Full-Stack:** Desenvolvi e mantive interfaces em Angular e APIs em .NET, trabalhando com Entity Framework Core, bancos de dados relacionais, endpoints REST, integrações e testes automatizados.
+
+---
+
+## 🚀 Ferramentas Técnicas
+
+**Experiência profissional**
+
+![C#](https://img.shields.io/badge/C%23-450693?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-450693?style=for-the-badge&logo=dotnet&logoColor=white)
+![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-450693?style=for-the-badge&logo=microsoft&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-450693?style=for-the-badge&logo=ollama&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-450693?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-450693?style=for-the-badge&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-450693?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Aplicadas em projetos**
+
+![C](https://img.shields.io/badge/C-450693?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-450693?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-450693?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-450693?style=for-the-badge&logo=spring&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-450693?style=for-the-badge&logo=vue.js&logoColor=white)
+![React](https://img.shields.io/badge/React-450693?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-450693?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Nest.js](https://img.shields.io/badge/nestjs-450693?style=for-the-badge&logo=nestjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-450693?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-450693?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-450693?style=for-the-badge&logo=linux&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-450693?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-450693?style=for-the-badge&logo=mysql&logoColor=white)
+![Ansys SCADE](https://img.shields.io/badge/Ansys%20SCADE-450693?style=for-the-badge&logo=ansys&logoColor=white)
+
+**Explorando atualmente**
+
+![C++](https://img.shields.io/badge/C%2B%2B-450693?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-450693?style=for-the-badge&logo=rust&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-450693?style=for-the-badge&logo=ruby&logoColor=white)
+
+---
+
+## 🎓 Formação e Certificações
+
+- **Análise e Desenvolvimento de Sistemas** — FATEC Prof. Jessen Vidal (Disciplinas concluídas; aguardando colação de grau, 2026).
+- **iSAQB Certified Professional for Software Architecture — Foundation Level (CPSA-F)**.
+- **Tecnologia da Informação (CE-245)** — ITA, aluna ouvinte/visitante.
+- **Sistemas Embarcados e de Tempo Real (CE-235)** — ITA, aluna ouvinte/visitante.
+- **Inglês — B2**.
+
+---
+
+## 🛸 Atividade no GitHub
+
+<div align="center">
+
+<a href="https://github.com/raphaelamonteiro">
+<img height="170em" src="https://github-readme-stats-one-orpin-23.vercel.app/api?username=raphaelamonteiro&show_icons=true&theme=midnight-purple&border_color=8C00FF&count_private=true&cache_seconds=1800&locale=pt-br" />
+<img height="170em" src="https://github-readme-stats-one-orpin-23.vercel.app/api/top-langs/?username=raphaelamonteiro&layout=compact&theme=midnight-purple&border_color=8C00FF&langs_count=8&cache_seconds=1800&locale=pt-br" />
+</a>
+
+</div>
+
+---
+
+## 🌎 Me encontre pela internet
+
+Construindo algo? Pesquisando algo? Interessado em software, sistemas ou espaço?
+
+**Vou adorar saber de você.**
+
+<div align="center">
+
+<a href="mailto:raphaelabm.dev@gmail.com">
+<img alt="Gmail" src="https://img.shields.io/badge/Gmail-493D9E?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+<a href="https://www.linkedin.com/in/raphaelamonteiro/" target="_blank">
+<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-493D9E?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="https://ilyraphaela.medium.com/" target="_blank">
+<img alt="Medium" src="https://img.shields.io/badge/Medium-493D9E?style=for-the-badge&logo=medium&logoColor=white">
+</a>
+<a href="https://leetcode.com/u/raphaelamonteiro/" target="_blank">
+<img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-493D9E?style=for-the-badge&logo=leetcode&logoColor=white">
+</a>
+<a href="https://raphaelamonteiro.vercel.app/" target="_blank">
+<img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-493D9E?style=for-the-badge&logo=vercel&logoColor=white">
+</a>
+
+</div>
 
 ---
 
@@ -58,36 +204,16 @@ while (mission_active) {
     engineer();
     improve();
 }
-```
-
----
-
-<div align="center">
-
-## 🌎 Onde me encontrar
-
-Construindo algo? Pesquisando algo? Só quer conversar sobre software, sistemas ou espaço?
-
-**Adoraria conversar.**
-
-<a href="mailto:raphaelabm.dev@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-493D9E?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/raphaelamonteiro/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-493D9E?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://ilyraphaela.medium.com/"><img alt="Medium" src="https://img.shields.io/badge/Medium-493D9E?style=for-the-badge&logo=medium&logoColor=white"></a>
-<a href="https://leetcode.com/u/raphaelamonteiro/"><img alt="LeetCode" src="https://img.shields.io/badge/-LeetCode-493D9E?style=for-the-badge&logo=LeetCode&logoColor=white"></a>
-<a href="https://raphaelamonteiro.vercel.app/"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-493D9E?style=for-the-badge&logo=vercel&logoColor=white"></a>
-</div>
-
----
-
-<div align="center">
 
 ```
-"There was no choice but to be pioneers."
+
+<div align="center">
+    
+"Não havia escolha a não ser sermos pioneiros."
 — Margaret Hamilton
-```
 
-<img src="https://github.com/raphaelamonteiro/raphaelamonteiro/blob/main/assets/stardew-purple.gif" width="120" alt="Stars & Purple Aesthetic"/>
-<br>
+<img src="https://github.com/raphaelamonteiro/raphaelamonteiro/blob/main/assets/stardew-purple.gif" width="120" alt="Stars and purple aesthetic"/>
 
-<p><a href="../README.md">🇺🇸 Read in English</a></p>
+<sub>🇺🇸 [Read in English](README.md)</sub>
+
 </div>
